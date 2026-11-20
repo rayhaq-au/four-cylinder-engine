@@ -4,7 +4,25 @@ A CAD project containing a SOLIDWORKS engine assembly and six component part fil
 
 The original CAD filenames are preserved so that the supplied assembly can resolve its component references.
 
+## Assembly preview
+
+![Four-cylinder engine assembly showing the pistons, connecting rods, and crankshaft](docs/images/engine-assembly.png)
+
+These are the original 640 × 480 model previews saved inside the supplied SOLIDWORKS files. They show the saved model views; no new CAD renders or assembly checks were performed.
+
+## Component gallery
+
+| Piston | Crankshaft |
+| --- | --- |
+| ![Piston](docs/images/piston.png) | ![Crankshaft](docs/images/crankshaft.png) |
+| **Connecting rod** | **Connecting rod cap** |
+| ![Connecting rod](docs/images/connecting-rod.png) | ![Connecting rod cap](docs/images/connecting-rod-cap.png) |
+| **Piston ring** | **Piston pin** |
+| ![Piston ring](docs/images/piston-ring.png) | ![Piston pin](docs/images/piston-pin.png) |
+
 ## Project files
+
+The model previews are available in this repository. Upload of the native CAD files listed below is pending; their links will work once the files have been added.
 
 | File | Description |
 | --- | --- |
@@ -23,7 +41,7 @@ The original CAD filenames are preserved so that the supplied assembly can resol
 3. Open `cad/Engine_Assembley.SLDASM` in a compatible version of SOLIDWORKS.
 4. If prompted to locate referenced components, browse to the same `cad` directory.
 
-The SOLIDWORKS version used to create the files has not been recorded. The repository contains the supplied native CAD files; assembly rebuild, motion, interference, and manufacturing checks have not been performed as part of this upload.
+The SOLIDWORKS version used to create the files has not been recorded. Assembly rebuild, motion, interference, and manufacturing checks have not been performed as part of preparing these previews.
 
 ## Working with the files
 
@@ -35,3 +53,4 @@ The SOLIDWORKS version used to create the files has not been recorded. The repos
 ## License
 
 No license has been selected for this project.
+
