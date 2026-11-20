@@ -1,0 +1,15 @@
+# SOLIDWORKS lock and temporary files
+~$*
+*.sldprt~
+*.sldasm~
+*.slddrw~
+*.SLDPRT~
+*.SLDASM~
+*.SLDDRW~
+*.swp
+
+# Local application shortcuts and operating system metadata
+*.lnk
+Thumbs.db
+Desktop.ini
+.DS_Store
